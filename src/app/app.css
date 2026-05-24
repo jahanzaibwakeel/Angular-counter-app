@@ -1,0 +1,35 @@
+
+h1{
+    justify-content: center;
+    text-align: center;
+}
+.count{
+    text-align: center;
+    font-size: 50px;
+    margin: 20px 0px;
+}
+.buttons{
+    gap: 10px 10px;
+    text-align: center;
+    display: flex;
+    padding-inline: 2px;
+    justify-content: center;
+    padding: 30px ;
+    align-items: center;
+}
+button{
+    padding:10px 18px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.add{
+    background-color: aqua;
+}
+.subs{
+    background-color: rgb(236, 109, 63);
+}
+.reset{
+    background-color: red;
+}
+
